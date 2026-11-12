@@ -1,3 +1,4 @@
+import java.util.*;
 public class Faction{
     private String faction;
     private String description;
@@ -8,14 +9,14 @@ public class Faction{
     private int commodities;
     private int flagship, war_sun, dreadnaught, carrier, cruiser, destroyer, fighter, pds, infantry, space_dock;
 
-    public Faction(String faction_name, String faction_description, ArrayList<String> tech_input, ArrayList<String> faction_tech_input, ArrayList<String> faction_abilities, int num_commodities, ArrayList<int> ships){
+    public Faction(String faction_name, String faction_description, ArrayList<String> tech_input, ArrayList<String> faction_tech_input, ArrayList<String> faction_abilities, int num_commodities, ArrayList<Integer> ships){
 
     }
 
 
-
     @Override
     public String toString(){
+        // finish toString later
         String output = "";
         output += "Faction: " + faction +"\n";
         output += "Abilities: " + abilities +"\n";
