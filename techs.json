@@ -1,24 +1,4 @@
 {
-    "Antimass Deflectors":{
-        "description": "Your ships can move into and through asteroid fields. When other players' units use SPACE CANNON against your units, apply -1 to the result of each die roll.",
-        "color": "blue",
-        "prereqs": 0,
-    },
-    "Gravity Drive":{
-        "description": "After you activate a system, apply +1 to the move value of 1 of your ships during this tactical action.",
-        "color": "blue",
-        "prereqs": 1,
-    },
-    "Fleet Logistics":{
-        "description": "During each of your turns of the action phase, you may perform 2 actions instead of 1.",
-        "color": "blue",
-        "prereqs": 2,
-    },
-    "Light/Wave Deflector":{
-        "description": "Your ships can move through systems that contain other players' ships.",
-        "color": "blue",
-        "prereqs": 3,
-    },
     "Neural Motivator":{
         "description": "During the status phase, draw 2 action cards instead of 1.",
         "color": "green",
@@ -37,6 +17,26 @@
     "X-89 Bacterial Weapon":{
         "description": "ACTION: Exhaust this card and choose 1 planet in a system that contains one or more of your ships that have BOMBARDMENT; destroy all infantry on that planet.",
         "color": "green",
+        "prereqs": 3,
+    },
+    "Antimass Deflectors":{
+        "description": "Your ships can move into and through asteroid fields. When other players' units use SPACE CANNON against your units, apply -1 to the result of each die roll.",
+        "color": "blue",
+        "prereqs": 0,
+    },
+    "Gravity Drive":{
+        "description": "After you activate a system, apply +1 to the move value of 1 of your ships during this tactical action.",
+        "color": "blue",
+        "prereqs": 1,
+    },
+    "Fleet Logistics":{
+        "description": "During each of your turns of the action phase, you may perform 2 actions instead of 1.",
+        "color": "blue",
+        "prereqs": 2,
+    },
+    "Light/Wave Deflector":{
+        "description": "Your ships can move through systems that contain other players' ships.",
+        "color": "blue",
         "prereqs": 3,
     },
     "Sarween Tools":{
@@ -78,4 +78,5 @@
         "description": "At the start of a space combat in a system that contains 3 or more of your non-fighter ships, your opponent must destroy 1 of his non-fighter ships.",
         "color": "red",
         "prereqs": 3,
-    },
+    }
+}
