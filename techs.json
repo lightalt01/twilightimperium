@@ -1,6 +1,81 @@
 {
+    "Antimass Deflectors":{
+        "description": "Your ships can move into and through asteroid fields. When other players' units use SPACE CANNON against your units, apply -1 to the result of each die roll.",
+        "color": "blue",
+        "prereqs": 0,
+    },
+    "Gravity Drive":{
+        "description": "After you activate a system, apply +1 to the move value of 1 of your ships during this tactical action.",
+        "color": "blue",
+        "prereqs": 1,
+    },
+    "Fleet Logistics":{
+        "description": "During each of your turns of the action phase, you may perform 2 actions instead of 1.",
+        "color": "blue",
+        "prereqs": 2,
+    },
     "Light/Wave Deflector":{
         "description": "Your ships can move through systems that contain other players' ships.",
         "color": "blue",
-        "prereqs": "3"
+        "prereqs": 3,
+    },
+    "Neural Motivator":{
+        "description": "During the status phase, draw 2 action cards instead of 1.",
+        "color": "green",
+        "prereqs": 0,
+    },
+    "Dacxive Animators":{
+        "description": "After you win a ground combat, you may place 1 infantry from your reinforcements on that planet.",
+        "color": "green",
+        "prereqs": 1,
+    },
+    "Hyper Metabolism":{
+        "description": "During the status phase, gain 2 command tokens instead of 1.",
+        "color": "green",
+        "prereqs": 2,
+    },
+    "X-89 Bacterial Weapon":{
+        "description": "ACTION: Exhaust this card and choose 1 planet in a system that contains one or more of your ships that have BOMBARDMENT; destroy all infantry on that planet.",
+        "color": "green",
+        "prereqs": 3,
+    },
+    "Sarween Tools":{
+        "description": "When 1 or more of your units use PRODUCTION, reduce the combined cost of the produced units by 1.",
+        "color": "yellow",
+        "prereqs": 0,
+    },
+    "Graviton laser System":{
+        "description": "You may exhaust this card before 1 or more of your units use SPACE CANNON; hits produced by those units must be assigned to non-fighter ships if able.",
+        "color": "yellow",
+        "prereqs": 1,
+    },
+    "Transit Diodes":{
+        "description": "You may exhaust this card at the start of your turn during the action phase; remove up to 4 of your ground forces from the game board and place them on 1 or more planets you control.",
+        "color": "yellow",
+        "prereqs": 2,
+    },
+    "Integrated Economy":{
+        "description": "After you gain control of a planet, you may produce any number of units on that planet that have a combined cost equal to or less than that planet's resource value.",
+        "color": "yellow",
+        "prereqs": 3,
+    },
+    "Plasma Scoring":{
+        "description": "When 1 or more of your units use BOMBARDMENT or SPACE CANNON, 1 of those units may roll 1 additional die.",
+        "color": "red",
+        "prereqs": 0,
+    },
+    "Magen Defense Grid":{
+        "description": "You may exhaust this card at the start of a round of ground combat on a planet that contains 1 or more of your units that have PLANETARY SHIELD; your opponent cannot make combat rolls during this combat round.",
+        "color": "red",
+        "prereqs": 1,
+    },
+    "Duranium Armor":{
+        "description": "During each combat round, after you assign hits to your units, repair 1 of your damaged units that did not use SUSTAIN DAMAGE during this combat round.",
+        "color": "red",
+        "prereqs": 2,
+    },
+    "Assault Cannon":{
+        "description": "At the start of a space combat in a system that contains 3 or more of your non-fighter ships, your opponent must destroy 1 of his non-fighter ships.",
+        "color": "red",
+        "prereqs": 3,
     },
