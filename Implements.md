@@ -2,9 +2,9 @@
 
 ## 1. The Galaxy Map & Planets
 
-* **Hex Tile Grid:** A map of connected hex tiles representing star systems, with Mecatol Rex in the center and each player's Home System on the outer edge.
+* **Tile Grid:** A map of connected hex tiles representing star systems, with Mecatol Rex in the center and each player's Home System on the outer edge. (DONE!!)
 * **Connections & Adjacency:** Systems count as adjacent if they touch along an edge, share a matching Wormhole (Alpha to Alpha, Beta to Beta), or are linked by Hyperlane lines (used to balance 3- to 5-player maps).
-* **Space Hazards (Anomalies):**
+* **Space Hazards (Anomalies):** (DONE!! at least for mention in Planet)
   * **Asteroid Fields:** Ships cannot enter or move through.
   * **Supernovas:** Completely impassable.
   * **Nebulas:** Ships must stop as soon as they enter, can only move 1 space when leaving, and defenders get +1 to Space Combat rolls.
