@@ -1,1 +1,6 @@
-
+{
+    "Light/Wave Deflector":{
+        "description": "Your ships can move through systems that contain other players' ships.",
+        "color": "blue",
+        "prereqs": "3"
+    },
