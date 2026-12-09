@@ -1,0 +1,107 @@
+{
+   "Abyz":{
+      "resource": 3,
+      "influence": 0,
+      "anomaly": "none",
+      "trait": "hazardous",
+      "tech_specialty": "none"
+   },
+   "Fria":{
+      "resource": 2,
+      "influence": 0,
+      "anomaly": "none",
+      "trait": "hazardous",
+      "tech_specialty": "none"
+   },
+   "Arinam":{
+      "resource": 1,
+      "influence": 2,
+      "anomaly": "none",
+      "trait": "industrial",
+      "tech_specialty": "none"
+   },
+   "Meer":{
+      "resource": 0,
+      "influence": 4,
+      "anomaly": "none",
+      "trait": "hazardous",
+      "tech_specialty": "warfare"
+   },
+   "Arnor":{
+      "resource": 2,
+      "influence": 1,
+      "anomaly": "none",
+      "trait": "industrial",
+      "tech_specialty": "none"
+   },
+   "Lor":{
+      "resource": 1,
+      "influence": 2,
+      "anomaly": "none",
+      "trait": "industrial",
+      "tech_specialty": "none"
+   },
+   "Bereg":{
+      "resource": 3,
+      "influence": 1,
+      "anomaly": "none",
+      "trait": "hazardous",
+      "tech_specialty": "none"
+   },
+   "Lirta IV":{
+      "resource": 2,
+      "influence": 3,
+      "anomaly": "none",
+      "trait": "hazardous",
+      "tech_specialty": "none"
+   },
+   "Centauri":{
+      "resource": 1,
+      "influence": 3,
+      "anomaly": "none",
+      "trait": "cultural",
+      "tech_specialty": "none"
+   },
+   "Gral":{
+      "resource": 1,
+      "influence": 1,
+      "anomaly": "none",
+      "trait": "industrial",
+      "tech_specialty": "propulsion"
+   },
+   "Coorneeq":{
+      "resource": 1,
+      "influence": 2,
+      "anomaly": "none",
+      "trait": "cultural",
+      "tech_specialty": "none"
+   },
+   "Resculon":{
+      "resource": 2,
+      "influence": 0,
+      "anomaly": "none",
+      "trait": "cultural",
+      "tech_specialty": "none"
+   },
+   "Dal Bootha":{
+      "resource": 0,
+      "influence": 2,
+      "anomaly": "none",
+      "trait": "cultural",
+      "tech_specialty": "none"
+   },
+   "Xxehan":{
+      "resource": 1,
+      "influence": 1,
+      "anomaly": "none",
+      "trait": "cultural",
+      "tech_specialty": "none"
+   },
+   "Lazar":{
+      "resource": 1,
+      "influence": 0,
+      "anomaly": "none",
+      "trait": "industrial",
+      "tech_specialty": "cybernetic"
+   },
+}

@@ -26,7 +26,7 @@ public class NPC { // placeholder name
    }
 
    // set methods
-   public void exCommodities(int exchanged) { // method to transform npc commodities into trade goods
+   public void exchangeCommodities(int exchanged) { // method to transform npc commodities into trade goods
       commodities -= exchanged;
       tGoods += exchanged;
    }

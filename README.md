@@ -1,3 +1,4 @@
-# TI4 game player
+# TI4 Game AI
 
-Compatible with base game, then PoK and TE to follow
+- Compatible with base game as well as PoK with TE to follow
+- Works as an 8th player
